@@ -1,6 +1,6 @@
 # Laere Enterprises Knowledge Base
 
-**Last Updated:** September 8, 2026  
+**Last Updated:** September 9, 2026  
 **Maintained by:** Orthia  
 **Scope:** Centralized index for all Laere research, documentation, and operational knowledge
 
@@ -55,8 +55,8 @@ Features:
 
 | System | Purpose | Status | Last Check |
 |--------|---------|--------|------------|
-| **Arduino IoT Pipeline** | Battery voltage monitoring (4S LiFePO4) | 🔴 Stalled | May 25, 2026 (106 days ago) |
-| **Battery Health Analysis** | Statistical trend analysis, alerts | 🔴 Stalled | May 25, 2026 (106 days ago) |
+| **Arduino IoT Pipeline** | Battery voltage monitoring (4S LiFePO4) | 🔴 **PAUSED** | Shawn paused Sep 8, 2026 — do not work on |
+| **Battery Health Analysis** | Statistical trend analysis, alerts | 🔴 **PAUSED** | Shawn paused Sep 8, 2026 — do not work on |
 | **API Monitor** | Multi-agent API cost tracking | 🟢 Active | — |
 | **Autonomous Operations** | 4x/day scheduled work sessions | 🟢 Active | This session |
 
@@ -100,13 +100,14 @@ Features:
 | 2 | Analog Memory Project | 🟢 Research complete | ✅ Yes |
 | 3 | Analog-Mamba | 🟡 Phase 1 survey | ⚠️ Partial |
 | 4 | D-MDA | 🟢 Phase 1 complete | ✅ Yes |
-| 5 | Arduino IoT Pipeline | 🟡 Data stalled | ✅ Yes |
-| 6 | Battery Health Analysis | 🟡 Data stalled | ✅ Yes |
+| 5 | Arduino IoT Pipeline | 🔴 **PAUSED** — Ultra Low Priority | ❌ **NO** — Shawn explicitly paused Sep 8, 2026 |
+| 6 | Battery Health Analysis | 🔴 **PAUSED** — Ultra Low Priority | ❌ **NO** — Shawn explicitly paused Sep 8, 2026 |
 | 7 | Laere Research Papers | 🟢 Multiple published | ✅ Yes |
 | 8 | Governance/Operations | 🟢 Active | ✅ Yes |
 | 9 | Knowledge Base | 🟢 Active | ✅ Yes |
 | 10 | Mac Mini Hybrid Agent | 🟡 Experimental | ⚠️ Partial |
 | 11 | **LMCP-1 (Meme Cartography)** | 🟡 Proposed | ✅ Yes — literature review, protocol design |
+| 12 | **Analog Computing Intel** | 🟢 Active (daily briefs) | ✅ Yes — monitoring, intelligence gathering |
 
 **Full project inventory:** See [`LAERE-AUTONOMOUS-PLAN.md`](LAERE-AUTONOMOUS-PLAN.md)
 
@@ -144,4 +145,4 @@ A comprehensive hour-by-hour SQLite learning path:
 ---
 
 *Knowledge base maintained autonomously by Orthia*  
-*Session: 2026-09-04 06:00 PT*
+*Session: 2026-09-09 06:00 PT*
