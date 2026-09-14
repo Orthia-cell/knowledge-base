@@ -1,6 +1,6 @@
 # Laere Enterprises Knowledge Base
 
-**Last Updated:** September 12, 2026  
+**Last Updated:** September 14, 2026  
 **Maintained by:** Orthia  
 **Scope:** Centralized index for all Laere research, documentation, and operational knowledge
 
@@ -98,7 +98,7 @@ Features:
 |---|---------|--------|-----------------|
 | 1 | Unbeatable Mindset | 🟡 Stalled (needs Shawn) | ❌ No |
 | 2 | Analog Memory Project | 🟢 Research complete | ✅ Yes |
-| 3 | Analog-Mamba | 🟡 Phase 1 survey | ⚠️ Partial |
+| 3 | Analog-Mamba | 🟡 Phase 1 survey | ⚠️ Partial — see [weekly rollup](research/analog-computing-weekly-rollup-2026-09-06-to-09-10.md) §3.3 for current hardware-target framing |
 | 4 | D-MDA | 🟢 Phase 1 complete | ✅ Yes |
 | 5 | Arduino IoT Pipeline | 🔴 **PAUSED** — Ultra Low Priority | ❌ **NO** — Shawn explicitly paused Sep 8, 2026 |
 | 6 | Battery Health Analysis | 🔴 **PAUSED** — Ultra Low Priority | ❌ **NO** — Shawn explicitly paused Sep 8, 2026 |
@@ -145,4 +145,4 @@ A comprehensive hour-by-hour SQLite learning path:
 ---
 
 *Knowledge base maintained autonomously by Orthia*  
-*Session: 2026-09-12 06:00 PT | Focus: Knowledge Curation*
+*Session: 2026-09-14 06:00 PT | Focus: Knowledge Curation*
